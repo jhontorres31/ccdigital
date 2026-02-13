@@ -1,0 +1,7 @@
+@media(max-width:799px) {
+    
+    #footer img {
+        margin-bottom: 15px;
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,147 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+
+    width: 390px;
+    height: 844px;
+}
+
+header{
+    height: 30px;
+    background: rgb(7, 32, 80);
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: 3px red solid; */
+    padding-top: 20px;
+    font-weight: bold;
+}
+section{
+    display: inline-block;
+    height: 720px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: center;
+    padding-left: 5px;
+   
+    /* padding: 15px; */
+    /* border: 3px blue solid;  */
+
+}
+
+#cajaContraloria{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width:360px;
+    height: 240px;
+    align-items: center;
+    
+    
+}
+
+#cajaProcuraduria{
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width:360px;
+    height: 240px;
+    
+}
+
+#cajaPolicia{
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width:360px;
+    height: 240px;
+    
+}
+
+.imagenes{
+
+    width:180px;
+    height: 200px;
+
+}
+
+#botonContraloria{
+
+    width: 180px;
+    height: 200px;
+    border: none;
+    color: white;
+    background: rgba(207, 15, 15, 0.932);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#botonProcuraduria {
+
+    width: 180px;
+    height: 200px;
+    border: none;
+    color: white;
+    background: rgb(13, 13, 182);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+
+#botonPolicia{
+
+    width: 180px;
+    height: 200px;
+    border: none;
+    color: white;
+    background: green;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+
+footer{
+
+    height: 68px ;
+    
+     background: white;
+
+}
+
+
+
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-left: 70px;
+    border-top: gray solid 1px;
+    padding-top: 10px;
+}
+
+
+.icon{
+
+    width: 30px;
+    height: 30px;
+}
+
+.cajaIcons{
+
+    display:inline-block;
+    text-align: center;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}

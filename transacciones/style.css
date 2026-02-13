@@ -1,0 +1,137 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+
+    width: 390px;
+    height: 844px;
+}
+
+header{
+    height: 30px;
+    background: rgb(7, 32, 80);
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: 3px red solid; */
+    padding-top: 20px;
+    font-weight: bold;
+}
+section{
+
+    height: 704px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    /* border: 3px blue solid;  */
+
+}
+
+#cajaPrincipal{
+    display: flex;
+    justify-content: space-around;
+    height: 60px;
+    border-bottom: 1px solid gray;
+    align-items: center;
+}
+
+#cajaOpciones{
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+    height: 30px;
+    line-height: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color: rgb(7, 32, 80) ;
+    color: white;
+    border-radius: 5px;
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+#filtro{
+
+    width: 60px;
+    height: 30px;
+    /* border: solid red 3px; */
+    background-image: url(../transacciones/img/filtrar.png);
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: right;
+    line-height: 30px;
+}
+
+#cajaImg{
+
+    width: 200px;
+    height: 200px;
+    margin-top: 70px;
+    margin-left: 80px;
+    background-image: url(../transacciones/img/mensaje-abierto.png);
+    background-size: 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#cajasBuzon{
+
+    width: 360px;
+    height: 200px;
+   
+    text-align: center;
+}
+
+#cajaCircular{
+
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    background-image: url(../transacciones/img/grabadora-de-leva.png);
+    background-repeat: no-repeat;
+    background-size: 40px;
+    background-position: center;
+    margin-left: 280px;
+    margin-top: 100px;
+    box-shadow: 1px 1px 10px 1px;
+}
+
+
+
+footer{
+
+    height: 70px ;
+    /* border: 3px red solid; */
+     background: white;
+
+}
+
+
+
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-left: 70px;
+    border-top: gray solid 1px;
+    padding-top: 10px;
+}
+
+
+.icon{
+
+    width: 30px;
+    height: 30px;
+}
+
+.cajaIcons{
+
+    display:inline-block;
+    text-align: center;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}

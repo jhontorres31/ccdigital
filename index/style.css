@@ -1,0 +1,242 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+
+    width: 390px;
+    height: 830px;
+}
+
+header{
+    height: 30px;
+    background: rgb(7, 32, 80);
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: 3px red solid; */
+    padding-top: 20px;
+    font-weight: bold;
+}
+#cajaActivo{
+    display: flex;
+    justify-content: space-around; 
+    width: 350px;
+    
+    
+}
+#pActivo{
+
+    width: 70px;
+    height: 20px;
+    background: rgb(33, 194, 12);
+    margin-bottom: 5px;
+    color: white;
+    text-align: center;
+    border-radius: 3px;
+    
+
+}
+
+#pUpdate{
+
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+#cajaImgCC{
+    width: 300px;
+  
+    border-left: 20px;
+    border-right: 20px;
+    align-items: center;
+    padding-left: 15px;
+}
+
+#imgCC{
+width: 330px;
+ margin-bottom: 50px;
+ border: 1px solid rgba(128, 128, 128, 0.459);
+ border-radius: 5%;
+}
+
+
+section{
+
+    height: 704px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    /* border: 3px blue solid;  */
+    
+}
+
+#informacionNuip{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    
+     
+}
+#informacionApellidos{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-bottom: 10px;
+}
+
+#informacionNombres{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-bottom: 10px;
+}
+
+#informacionNacionalidad{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-bottom: 10px;
+}
+
+#informacionFecha{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-bottom: 10px;
+}
+
+#informacionSexo{
+    width: 360px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     margin-bottom: 10px;
+}
+
+h3{
+    font-size: 15px;
+    color: rgb(21, 108, 148);
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+#cajaBotones{
+    display: flex;
+    justify-content: space-between;
+    width: 360px;
+    height: 60px;
+    
+}
+#botonCompartir{
+
+   
+    width: 300px;
+    height: 60px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(7, 32, 80);
+    color: white;
+    font-size: 20px;
+    border-radius: 80px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#circle{
+
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+    border-color: rgb(7, 32, 80);
+    background-color: rgba(255, 255, 255, 0.932);
+    margin-right: 10px;
+    background-image: url(../index/img/qr.png);
+    background-position: center;
+    background-size: 25px;
+    background-repeat: no-repeat;
+
+}
+
+#botonVerificar{
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    border: solid black 2px;
+    background-image: url(../index/img/verificar.png);
+    background-position: center;
+    background-size: 30px;
+    background-repeat: no-repeat;
+    margin-top: 5px;
+    
+}
+
+#imgVerificar{
+
+    width: 30px;
+    height: 30px;
+}
+
+
+hr{
+
+    margin-bottom: 20px;
+    color: rgba(128, 128, 128, 0.719);
+}
+
+footer{
+
+    height: 70px ;
+    /* border: 3px red solid; */
+     background: white;
+
+}
+
+
+
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    padding-right: 70px;
+    padding-left: 70px;
+    border-top: gray solid 1px;
+    padding-top: 10px;
+}
+
+
+.icon{
+
+    width: 30px;
+    height: 30px;
+}
+
+.cajaIcons{
+
+    display:inline-block;
+    text-align: center;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
